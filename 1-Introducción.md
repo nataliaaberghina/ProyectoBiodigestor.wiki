@@ -1,0 +1,1 @@
+El proyecto biodigestor busca implementar un sistema cerrado para descomponer residuos orgánicos de manera sostenible. Mediante la acción de microorganismos en ausencia de oxígeno, se generará biogás, una fuente de energía renovable, y fertilizante natural. Este proyecto tiene como objetivo mejorar la gestión de residuos y contribuir a la producción de energía limpia.
